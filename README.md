@@ -12,7 +12,7 @@ ResNet50 tabanlı rakun tespit modeli, FastAPI ile Docker üzerinde sunulmaktad�
 
 ```bash
 # Repo'yu klonla
-git clone https://github.com/KULLANICI_ADI/raccoon-detector-api.git
+git clone https://github.com/Emre-aldmz/raccoon-detector-api.git
 cd raccoon-detector-api
 
 # Docker ile başlat
