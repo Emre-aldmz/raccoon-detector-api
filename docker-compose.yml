@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  raccoon-detector:
+    build: .
+    container_name: raccoon-detector-api
+    ports:
+      - "7001:7001"
+    environment:
+      - MODEL_PATH=/app/models/raccoon_detector.pth
+    restart: unless-stopped
